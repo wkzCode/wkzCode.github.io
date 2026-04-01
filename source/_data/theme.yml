@@ -1,0 +1,48 @@
+﻿favicon: /img/favicon.svg
+avatar: /img/avatar.svg
+author: Kunzhi Wang
+author_bio: Focused on efficient AI systems.
+
+since: 2026
+
+menu:
+  About: /#About
+  News: /#News
+  Publications: /#Publications
+  Internship: /#Internship
+  Services: /#Services
+  Blog: /archives
+
+loading_bg:
+  flink: /img/avatar.svg
+
+social:
+  enable: true
+social_links:
+  fab fa-google: https://scholar.google.com/citations?user=Pbs6x4QAAAAJ
+  fab fa-orcid: https://orcid.org/0009-0006-2911-3342
+  fab fa-github: https://github.com/wkzcode
+
+e_social:
+  enable: false
+e_social_links:
+  Google Scholar: https://scholar.google.com/ || fas fa-graduation-cap
+  ORCID: https://orcid.org/ || fab fa-orcid
+
+cv_dl:
+  enable: false
+  dir: /attaches/CV.pdf
+  description: Download CV
+
+box_shadow:
+  enable: false
+
+CDN_USE:
+  css:
+    - /css/index.css
+    - https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.13.0/css/all.min.css
+    - /css/override.css
+  js:
+    - https://cdn.jsdelivr.net/npm/jquery@latest/dist/jquery.min.js
+    - https://cdn.jsdelivr.net/npm/jquery-pjax@latest/jquery.pjax.min.js
+    - /js/main.js

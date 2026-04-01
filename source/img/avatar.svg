@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract avatar placeholder</title>
+  <desc id="desc">A warm minimal geometric avatar used as a temporary profile image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1dfca" />
+      <stop offset="100%" stop-color="#d8b792" />
+    </linearGradient>
+    <linearGradient id="shape" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8f4f2a" />
+      <stop offset="100%" stop-color="#c38553" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="url(#bg)" />
+  <circle cx="120" cy="90" r="42" fill="#fff6ec" />
+  <path d="M53 192c7-41 35-67 67-67s60 26 67 67" fill="#fff6ec" />
+  <circle cx="120" cy="90" r="26" fill="url(#shape)" opacity="0.88" />
+  <path d="M72 192c8-28 27-46 48-46s40 18 48 46" fill="url(#shape)" opacity="0.88" />
+  <path d="M36 58c21-25 46-38 74-38" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="10" opacity="0.55" />
+</svg>
